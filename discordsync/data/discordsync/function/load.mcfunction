@@ -17,8 +17,8 @@ execute unless block 1000 49 4 command_block run setblock 1000 49 4 command_bloc
 
 
 ## Set Version - Mmp format
-# current version: v1.2.2
-scoreboard players set .version ds.config 122
+# current version: v1.2.3
+scoreboard players set .version ds.config 123
 
 ## /http On Load
 # Load message

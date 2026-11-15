@@ -2,17 +2,23 @@
 This changelog documents all releases since v1.0.0.
 
 # v1.x
+## v1.2.3 — November 15, 2026
+### Fixes
+- When syncing multiple messages, a small delay has been introduced (if MiniMessage parsing is enabled) to fix newest recent messages not being synced
+
+
+
 ## v1.2.2 — November 15, 2026
 ### Fixes
-- Fixed a bug with commands being broken without a player online
-    - As a side effect, MiniMessage will no longer be parsed when running a DiscordSync command.
+- Commands are no longer broken with no players online
+    - As a side effect, MiniMessage will no longer be parsed when running a DiscordSync command
 - Structured message processing
 
 
 
 ## v1.2.1 — November 07, 2026
 ### Additions
-- Experimental update checker: Requests the Mosse Worlds repository.
+- Experimental update checker: Requests the Mosse Worlds repository
 - Troubleshooting guide in `README.md` *(added after update)*
 
 ### Fixes
