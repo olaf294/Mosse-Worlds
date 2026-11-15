@@ -2,7 +2,7 @@ data modify storage discordsync:data temp.mute.list set from storage discordsync
 
 # if there are no muted users
 execute unless data storage discordsync:data muted[0] run data modify storage discordsync:data body.content set value "**There are no muted users.**"
-execute unless data storage discordsync:data muted[0] run return run function discordsync:message/send with storage discordsync:data data
+execute unless data storage discordsync:data muted[0] run return run function discordsync:message/send/discord with storage discordsync:data data
 
 # if one muted user
 execute if data storage discordsync:data muted[0] unless data storage discordsync:data muted[1] run return run function discordsync:commands/_mute/list/macro_single with storage discordsync:data muted[0]
@@ -13,4 +13,4 @@ function discordsync:commands/_mute/list/concat
 
 # set message and send
 function discordsync:commands/_mute/list/final with storage discordsync:data temp.mute
-function discordsync:message/send with storage discordsync:data data
+function discordsync:message/send/discord with storage discordsync:data data

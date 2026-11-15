@@ -1,7 +1,5 @@
-function discordsync:util/prepare_embed
-
 $data modify storage discordsync:data body.embeds set value [{"color":47872,"title":"**$(name)** joined the world.","thumbnail":{"url":"https://mc-heads.net/head/$(name)/48/left"},"description":"Online players: $(count)"}]
 
 execute unless score @s ds.style matches -2147483648..2147483647 run scoreboard players set @s ds.style 1
 
-function discordsync:message/send with storage discordsync:data data
+function discordsync:message/send/discord with storage discordsync:data data

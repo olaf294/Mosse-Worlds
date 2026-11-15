@@ -10,7 +10,7 @@ execute if data storage discordsync:data cm.attachments[0] unless data storage d
 # MULTIPLE attachments
 execute if data storage discordsync:data cm.attachments[1] run data modify storage discordsync:data cm.att set value \
     {text:"[ᴀᴛᴛᴀᴄʜᴍᴇɴᴛꜱ]",color:"#99c3ff",underlined:1b,click_event:{action:open_url,url:""},hover_event:{action:show_text,value:"Cʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ᴍᴇꜱꜱᴀɢᴇ."},extra:[{text:" ",underlined:0b}]}
-execute if data storage discordsync:data cm.attachments[1] run function discordsync:message/set_message_link with storage discordsync:data data
+execute if data storage discordsync:data cm.attachments[1] run function discordsync:util/set_message_link with storage discordsync:data data
 
 # NO attachments 
 execute unless data storage discordsync:data cm.attachments[] run data modify storage discordsync:data cm.att set value ""

@@ -1,4 +1,6 @@
 ## preparations
+# Set as command to not break MiniMessage parser
+scoreboard players set .command ds.config 1
 
 data modify storage discordsync:data data.prev_cmd set from storage discordsync:data cm.id
 data modify storage discordsync:data cm.cmd set string storage discordsync:data cm.content 1

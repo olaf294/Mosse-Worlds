@@ -6,4 +6,4 @@ execute unless data block 1000 50 6 LastOutput run data modify storage discordsy
 
 function discordsync:commands/_eval/concat with storage discordsync:data temp.concat
 
-function discordsync:message/send with storage discordsync:data data
+function discordsync:message/send/discord with storage discordsync:data data

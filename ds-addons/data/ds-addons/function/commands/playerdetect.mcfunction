@@ -31,4 +31,4 @@ unless score .torston_online playerdetect matches 1 \
 unless score .logbog_online playerdetect matches 1 run data modify storage discordsync:data temp.pd.noone set value "**No staff members are online at the moment.**"
 
 function ds-addons:commands/_pd/set_message with storage discordsync:data temp.pd
-function discordsync:message/send with storage discordsync:data data
+function discordsync:message/send/discord with storage discordsync:data data

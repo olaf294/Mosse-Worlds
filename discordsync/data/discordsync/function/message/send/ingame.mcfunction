@@ -25,7 +25,7 @@ tellraw @a[scores={ds.style=2}] \
 execute if data storage discordsync:data cm.att run data modify storage discordsync:data cm.att set value \
  {text:"[Attachment Included]",color:blue,click_event:{action:open_url,url:""},hover_event:{action:show_text,value:"Cʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ᴀᴛᴛᴀᴄʜᴍᴇɴᴛ."},extra:[{text:" ",underlined:0b}]}
 execute if data storage discordsync:data cm.attachments[0] unless data storage discordsync:data cm.attachments[1] run data modify storage discordsync:data cm.att.click_event.url set from storage discordsync:data cm.attachments[0].url
-execute if data storage discordsync:data cm.attachments[1] run function discordsync:message/set_message_link with storage discordsync:data data
+execute if data storage discordsync:data cm.attachments[1] run function discordsync:util/set_message_link with storage discordsync:data data
 
 # Modify reply, pin and forward style
 execute if data storage discordsync:data cm.message_reference{type:0} run data modify storage discordsync:data cm.modifier set value {text:"[Reply]",color:"#dd8800",extra:[" "]}

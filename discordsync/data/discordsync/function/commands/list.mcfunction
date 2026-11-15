@@ -9,11 +9,11 @@ execute if data storage discordsync:data temp.list[0] unless data storage discor
 
 # if no players are online
 execute unless data storage discordsync:data temp.list[0] run data modify storage discordsync:data body.content set value "__**There are 0 players online.**__"
-execute unless data storage discordsync:data temp.list[0] run return run function discordsync:message/send with storage discordsync:data data
+execute unless data storage discordsync:data temp.list[0] run return run function discordsync:message/send/discord with storage discordsync:data data
 
 # if more are online
 function discordsync:commands/_list/multi/concat
 execute store result storage discordsync:data temp.concat.count int 1 if entity @a
 function discordsync:commands/_list/multi/final with storage discordsync:data temp.concat
 
-function discordsync:message/send with storage discordsync:data data
+function discordsync:message/send/discord with storage discordsync:data data

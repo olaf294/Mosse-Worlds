@@ -4,4 +4,4 @@ data modify storage discordsync:data body.content set value \
     `!mute <list[id]>` — Stops sending messages from mentioned users. (alias: `!block`)\n  `!mute list` — Lists muted users.\n  `!unmute <list[id]>` — Re-enables sending messages from mentioned users. (alias: `!unblock`)"
 
 function #ds-addons:edit_help
-function discordsync:message/send with storage discordsync:data data
+function discordsync:message/send/discord with storage discordsync:data data
