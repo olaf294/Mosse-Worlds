@@ -6,7 +6,7 @@ $execute if data storage discordsync:data muted[{id:"$(id)"}] run return run tel
 
 
 ## Style 1 - Modern
-tellraw @a[scores={ds.style=1}] \
+tellraw @a[scores={ds.style=1,ds.should_get=1,ds.should_get=1}] \
 [{text:"  ",hover_event:{action:show_text,value:[{storage:"discordsync:data",nbt:cm.time,interpret:1b,color:gray},{text:" UTC",color:gray},\
  {text:"\nTʜɪꜱ ɪꜱ ᴀ ",color:white},{text:"Dɪꜱᴄᴏʀᴅ",color:"#9999ff"},{text:"Sʏɴᴄ",color:"#7070ff"}, {text:" ᴍᴇꜱꜱᴀɢᴇ!",color:white}]}},{text:"» ",color:gray},\
  {text:"‹",color:"#7070ff"},{text:"@",color:"#aaaaff"},{storage:"discordsync:data",nbt:cm.name,interpret:1b,color:"#aaaaff"},{text:"› ",color:"#7070ff"},\
@@ -14,7 +14,7 @@ tellraw @a[scores={ds.style=1}] \
 
 
 ## Style 2 - Vanilla
-tellraw @a[scores={ds.style=2}] \
+tellraw @a[scores={ds.style=2,ds.should_get=1}] \
 [{text:"<",hover_event:{action:show_text,value:[{storage:"discordsync:data",nbt:cm.time,interpret:1b,color:gray},{text:" UTC",color:white},\
  {text:"\nTʜɪꜱ ɪꜱ ᴀ ",color:white},{text:"Dɪꜱᴄᴏʀᴅ",color:"#9999ff"},{text:"Sʏɴᴄ",color:"#7070ff"}, {text:" ᴍᴇꜱꜱᴀɢᴇ!",color:white}]},color:white},\
  {text:"@",color:"#9999ff"},{storage:"discordsync:data",nbt:cm.name,interpret:1b,color:"#9999ff"},{text:"> ",color:white},\
@@ -35,7 +35,7 @@ execute if data storage discordsync:data cm.message_reference{type:1} run data m
 
 
 ## Style 3 - Lobby (LegitiDevs)
-tellraw @a[scores={ds.style=3}] \
+tellraw @a[scores={ds.style=3,ds.should_get=1}] \
 [{text:"",hover_event:{action:show_text,value:[{storage:"discordsync:data",nbt:cm.time,interpret:1b,color:gray},{text:" UTC",color:white},\
  {text:"\nTʜɪꜱ ɪꜱ ᴀ ",color:white},{text:"Dɪꜱᴄᴏʀᴅ",color:"#9999ff"},{text:"Sʏɴᴄ",color:"#7070ff"}, {text:" ᴍᴇꜱꜱᴀɢᴇ!",color:white}]},color:white},\
  {text:"ᴅɪsᴄᴏʀᴅ ",color:blue,bold:1b},{storage:"discordsync:data",nbt:cm.name,interpret:1b,color:yellow},{text:": ",color:dark_gray},\
@@ -43,7 +43,7 @@ tellraw @a[scores={ds.style=3}] \
 
 
 ## Style 4 - ChatSync (sea4_18)
-tellraw @a[scores={ds.style=4}] \
+tellraw @a[scores={ds.style=4,ds.should_get=1}] \
 [{text:"",hover_event:{action:show_text,value:[{storage:"discordsync:data",nbt:cm.time,interpret:1b,color:gray},{text:" UTC",color:white},\
  {text:"\nTʜɪꜱ ɪꜱ ᴀ ",color:white},{text:"Dɪꜱᴄᴏʀᴅ",color:"#9999ff"},{text:"Sʏɴᴄ",color:"#7070ff"}, {text:" ᴍᴇꜱꜱᴀɢᴇ!",color:white}]},color:white},\
  {text:"[Discord] ",color:blue},{storage:"discordsync:data",nbt:cm.name,interpret:1b,color:white},{text:": ",color:white},\
@@ -51,7 +51,7 @@ tellraw @a[scores={ds.style=4}] \
 
 
 ## Style 5 - Lobby (normal chat)
-tellraw @a[scores={ds.style=5}] \
+tellraw @a[scores={ds.style=5,ds.should_get=1}] \
 [{text:"",hover_event:{action:show_text,value:[{storage:"discordsync:data",nbt:cm.time,interpret:1b,color:gray},{text:" UTC",color:white},\
  {text:"\nTʜɪꜱ ɪꜱ ᴀ ",color:white},{text:"Dɪꜱᴄᴏʀᴅ",color:"#9999ff"},{text:"Sʏɴᴄ",color:"#7070ff"}, {text:" ᴍᴇꜱꜱᴀɢᴇ!",color:white}]},color:white},\
  {storage:"discordsync:data",nbt:cm.name,interpret:1b,color:"#9999ff"},{text:": ",color:dark_gray},\

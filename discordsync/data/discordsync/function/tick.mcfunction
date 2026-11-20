@@ -24,3 +24,6 @@ scoreboard players operation .players_prev ds.config = .players ds.config
 execute store result score .players ds.config if entity @a
 execute if score .players ds.config < .players_prev ds.config as @a run function discordsync:util/ld/as_all
 execute if score .players ds.config < .players_prev ds.config run function discordsync:util/ld/left with storage discordsync:data playerlist[0]
+
+# Auto-Send
+execute as @a if items entity @s weapon.mainhand written_book[custom_data={discordsync_send:1b}] run return run function discordsync:send/set_content with entity @s SelectedItem.components.minecraft:written_book_content.pages[0]

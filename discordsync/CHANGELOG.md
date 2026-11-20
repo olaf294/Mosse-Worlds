@@ -2,6 +2,13 @@
 This changelog documents all releases since v1.0.0.
 
 # v1.x
+## v1.3 — November 20 *?* 2026
+### Additions
+- Added automatic sending of messages
+- New `/trigger ds.config` features
+
+
+
 ## v1.2.3 — November 15, 2026
 ### Fixes
 - When syncing multiple messages, a small delay has been introduced (if MiniMessage parsing is enabled) to fix newest recent messages not being synced
@@ -53,7 +60,7 @@ This changelog documents all releases since v1.0.0.
 
 ## v1.0.1 — October 29, 2026
 ### Additions
-- !**Permanent**! Uninstall function
+- **(*Permanent*)** Uninstall function
 
 ### Fixes
 - Link in `!version` command will no longer be embedded

@@ -1,0 +1,2 @@
+tellraw @a[tag=is_admin] [{text:"",click_event:{action:open_url,url:"https://github.com/olaf294/Mosse-Worlds/tree/main/discordsync"}},\
+ {text:"👾 Dɪꜱᴄᴏʀᴅ",color:"#9999ff"},{text:"Sʏɴᴄ",color:"#7777ff"},{text:" » ",color:gray},{text:"ⓘ ",color:aqua},{text:"ᴛʜɪꜱ ʙᴜɪʟᴅ ɪꜱ ꜱᴇᴛ ᴀꜱ ɴᴇᴡᴇʀ ᴛʜᴀɴ ᴛʜᴇ ɴᴇᴡᴇꜱᴛ ᴀᴠᴀɪʟᴀʙʟᴇ ᴠᴇʀꜱɪᴏɴ. ",color:yellow}]

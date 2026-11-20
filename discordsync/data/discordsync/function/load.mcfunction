@@ -4,6 +4,7 @@ scoreboard objectives add ds.rejoin custom:leave_game
 scoreboard objectives add ds.config trigger
 scoreboard objectives add ds.send trigger
 scoreboard objectives add ds.style dummy
+scoreboard objectives add ds.should_get dummy
 
 scoreboard objectives add requests dummy
 
@@ -17,8 +18,8 @@ execute unless block 1000 49 4 command_block run setblock 1000 49 4 command_bloc
 
 
 ## Set Version - Mmp format
-# current version: v1.2.3
-scoreboard players set .version ds.config 123
+# current version: v1.3.0
+scoreboard players set .version ds.config 130
 
 ## /http On Load
 # Load message
