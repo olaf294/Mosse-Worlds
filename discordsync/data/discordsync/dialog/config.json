@@ -1,0 +1,2 @@
+{"type":"notice","title":"DiscordSync — Config","body":{"type":"plain_message","contents":{"text":"Click the button below to open the config."},"width":500},"action":
+{"label":{"text":"Open Config"},"action":{"type":"run_command","command":"function discordsync:_settings/init_dialog"}}}

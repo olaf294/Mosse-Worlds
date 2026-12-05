@@ -2,7 +2,16 @@
 This changelog documents all releases since v1.0.0.
 
 # v1.x
-## v1.3 — November 20 *?* 2026
+## v1.4.0 — November 28, 2026
+### Additions
+- Notification for updates now shows every 3 successful reloads
+- Added basic documentation
+- Secure Token Storage (experimental)
+    - To enable, run the following command: `/scoreboard players set .secure_token ds.config 1`
+
+
+
+## v1.3 — November 20, 2026
 ### Additions
 - Added automatic sending of messages
 - New `/trigger ds.config` features

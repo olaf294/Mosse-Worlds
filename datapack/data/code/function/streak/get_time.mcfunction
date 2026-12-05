@@ -2,7 +2,7 @@
 scoreboard players operation .day ds.realtime = .time time
 
 # get it as the day
-scoreboard players operation .day ds.realtime /= #div_ratio ds.realtime
+scoreboard players operation .day ds.realtime /= 86400 numbers
 
 # get yesterday
 execute store result score .yesterday ds.realtime run scoreboard players remove .day ds.realtime 1

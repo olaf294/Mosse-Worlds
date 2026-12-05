@@ -33,6 +33,7 @@ After the pack is uploaded successfully, you can close the editor and go back in
 ### Config Dialog
 If you did everything correctly to this point, you should get a warning about the config missing. This is a built-in feature to help you set up the datapack more easily.
 You can click on the message in chat to automatically auto-complete `/function discordsync:_settings/init_dialog`.
+Once you restart the world, you can also access the config with the following command: `dialog show @s discordsync:config`
 
 Run this command and you will see the main settings menu for DiscordSync. Do not get confused about the mode, as long as that is set to default, you are good.
 Now for each field, do the following:

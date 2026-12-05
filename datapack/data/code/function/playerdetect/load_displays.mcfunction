@@ -1,3 +1,5 @@
+kill @e[type=text_display,tag=display]
+
 summon text_display 11.9 66.9 -14.5 {Tags:["display",   "moss_status"],Rotation:[90,0],transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[1.45f,1.45f,1.45f],translation:[0.0f,0.0f,0.0f]},line_width:200,text:[{player:Legitermoose},{text:" Lᴇɢɪᴛᴇʀᴍᴏᴏꜱᴇ Sᴛᴀᴛᴜꜱ: ",color:light_purple},{text:"ᴜɴᴋɴᴏᴡɴ",color:yellow}]}
 summon text_display 11.9 66.5 -14.5 {Tags:["display"                 ],Rotation:[90,0],transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[1.0f, 1.0f, 1.0f ],translation:[0.0f,0.0f,0.0f]},line_width:250,text:{text:"Cʜᴇᴄᴋ ᴛᴏ ꜱᴇᴇ ɪꜰ Lᴇɢɪᴛᴇʀᴍᴏᴏꜱᴇ ɪꜱ ᴏɴʟɪɴᴇ.",color:gray}}
 summon text_display 11.9 66.1 -14.5 {Tags:["display",    "moss_world"],Rotation:[90,0],transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[1.0f, 1.0f, 1.0f ],translation:[0.0f,0.0f,0.0f]},line_width:500,text:[{text:"Wᴏʀʟᴅ ᴡɪʟʟ ᴅɪꜱᴘʟᴀʏ ",color:gray,extra:[{text:"ʜᴇʀᴇ",color:dark_gray}]},{text:".",color:gray}]}

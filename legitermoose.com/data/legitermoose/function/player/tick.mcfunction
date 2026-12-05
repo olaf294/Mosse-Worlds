@@ -34,10 +34,10 @@ stopsound @s * block.end_portal.spawn
 
 # Edit world name / icon
 execute if items entity @s player.cursor paper[custom_data~{rename_world:1b},custom_name] run function legitermoose:world/feat/worldsettings/world_name/prep_setting_name
-execute if items entity @s code:all_slots paper[custom_data~{rename_world:1b}] run clear @s paper[custom_data~{rename_world:1b}]
+execute if items entity @s code:all_slots_nocursor paper[custom_data~{rename_world:1b}] run clear @s paper[custom_data~{rename_world:1b}]
 
 execute if items entity @s player.cursor paper[custom_data~{reicon_world:1b},custom_name] run function legitermoose:world/feat/worldsettings/world_icon/prep_setting_icon
-execute if items entity @s code:all_slots paper[custom_data~{reicon_world:1b}] run clear @s paper[custom_data~{reicon_world:1b}]
+execute if items entity @s code:all_slots_nocursor paper[custom_data~{reicon_world:1b}] run clear @s paper[custom_data~{reicon_world:1b}]
 
 # get world ids etc.
 execute positioned 0 64 0 as @s[distance=300..] run function legitermoose:mosse/not_spawn

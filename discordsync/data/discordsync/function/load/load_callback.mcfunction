@@ -4,4 +4,4 @@ tellraw @a[tag=is_admin] ["",{text:"👾 Dɪꜱᴄᴏʀᴅ",color:"#9999ff"},{te
 
 data remove storage discordsync:data application
 
-schedule function discordsync:load/check_for_updates 10
+schedule function discordsync:load/update/check 10
