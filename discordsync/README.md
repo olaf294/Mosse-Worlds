@@ -40,7 +40,7 @@ Now for each field, do the following:
 
 | Variable | Input |
 |-|-|
-| Bot Token | Enter your Bot Token **WITHOUT** any extra decorators. No further spaces, extra prefixes or suffixes may be entered. |
+| Bot Token | Enter your Bot Token **WITHOUT** any extra decorators. No further spaces, extra prefixes or suffixes may be entered. IMPORTANT: This might get discontinued in the future! Read [here][SecureToken] for more details. |
 | Webhook URL | Enter your Webhook URL **WITHOUT** any extra decorators. This is the webhook that will send messages from `/trigger ds.send`. |
 | Channel ID | Enter the Channel ID of the channel that you want to sync from / to. To be able to get the channel ID, enable Developer Mode in Discord Settings.
 | Guild ID | Optional. Enter the Server ID of the server you want to have roles taken from. This is used for getting a role list of your Guild.
@@ -57,6 +57,15 @@ Now for each field, do the following:
 If everything goes right, you will now be able to send messages in Discord that appear in the in-game chat.
 
 If not, try contacting me and I will help you with troubleshooting. **A guide for troubleshooting can be found *below*.**
+
+### v1.4+ Secure Token Storage
+In versions 1.4 and above, there has been introduced a new way to store the Bot Token. To enable this new experimental security improvement, you will have to set a score flag.
+
+Run `scoreboard players set .secure_token ds.config 1` to enable Secure Token storage. After you've done that, proceed to the folder `__token__` in the datapack. There, you will find a README and a .TEMPLATE file with further instructions on how to set your token up. 
+
+When using Secure Tokens, your currently saved token in the config dialog **WILL BE DELETED**. Please **BACK UP** your token before switching to Secure Tokens.  
+
+**IMPORTANT**: YOU WILL HAVE TO UPDATE THE TOKEN EACH TIME YOU UPDATE THE DATAPACK. This is for additional security, although it doesn't stop against simply looking into the code (devs) or reading the storage with an interceptor. This does however provide protection against reading out the token from the storage with an accidental admin command through Discord. 
 
 ## Addons
 If you want to expand on DiscordSync, you can use the namespace `ds-addons` and the built-in function tags `function #ds-addons:edit_help` (to edit the `!help` message) and `function #ds-addons:commands` (to add your own custom commands).
@@ -101,9 +110,18 @@ If you are still encountering any issues with DiscordSync, check these following
 
 ---
 
+- **I see the "Setup required" notification despite having set a token in the config!**
+    - You might be using Secure Tokens. In this case, you can either follow the Secure Token setup or (NOT RECOMMENDED FOR SECURITY) disable the feature by running `/scoreboard players set .secure_token ds.config 0`.
+    - To set up Secure Tokens, read [this section][SecureToken].
+
 - **My issue is not on here!**
     - Contact me. Either make a GitHub issue where you describe your problem in detail or message me through any means of communication that is suitable. I will try to help you as best as I can. 
 
 
 ## Yapping
 DiscordSync is just a quick little project that started off because I saw ChatSync and wanted to make it but "better" and "open source". I quickly made a prototype, then I progressively added more and more features to the datapack. Now, with *a few* hours put into this project and many features, it is more than fun to find new mechanics and use them to add even more features that will come in handy at *some point in time*. For now, DiscordSync will continue to grow and see updates.  
+
+## Disclaimer
+We are not responsible for any bot tokens that get compromised through usage of this software. We attempt to keep the data
+
+[SecureToken]: #v14-secure-token-storage
