@@ -2,12 +2,27 @@
 This changelog documents all releases since v1.0.0.
 
 # v1.x
-## v1.4.0 — November 28, 2026
+## v1.5.0 — December 07, 2026
+### Additions 
+- In `/trigger ds.send`, clicking "Done" now sends your message
+- Remove dependency on a version integer, instead storing semver
+- Add prefixing with :: in Discord to not sync
+- Allow disabling DiscordSync triggers (more info [here](documentation.md#disabling-triggers))
+
+
+
+### Fixes
+- Incoming messages could be seen for a brief period in the playerlist header
+- Command processing when no players are online works with MiniMessage parsing on again
+
+
+
+## v1.4.0 — December 05, 2026
 ### Additions
 - Notification for updates now shows every 3 successful reloads
 - Added basic documentation
 - Secure Token Storage (experimental)
-    - To enable, run the following command: `/scoreboard players set .secure_token ds.config 1`
+	- To enable, run the following command: `/scoreboard players set .secure_token ds.config 1`
 
 
 
@@ -27,7 +42,7 @@ This changelog documents all releases since v1.0.0.
 ## v1.2.2 — November 15, 2026
 ### Fixes
 - Commands are no longer broken with no players online
-    - As a side effect, MiniMessage will no longer be parsed when running a DiscordSync command
+	- As a side effect, MiniMessage will no longer be parsed when running a DiscordSync command
 - Structured message processing
 
 

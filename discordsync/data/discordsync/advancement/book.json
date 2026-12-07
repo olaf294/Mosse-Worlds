@@ -1,0 +1,22 @@
+{
+    "criteria": {
+        "a": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [ "writable_book", "written_book" ],
+                        "predicates": {
+                            "custom_data": {
+                                "discordsync_send": true
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "discordsync:send/on_done"
+    }
+}

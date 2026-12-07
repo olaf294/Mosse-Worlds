@@ -18,7 +18,6 @@ scoreboard objectives remove ds.send
 scoreboard objectives remove ds.should_get
 
 kill e-0-0-0-e
-setblock 1000 49 4 air
-setblock 1000 50 5 air
-setblock 1000 50 6 air
+fill 1000 49 3 1000 49 4 air
+fill 1000 50 5 1000 50 6 air
 forceload remove 990 10

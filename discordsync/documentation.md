@@ -26,6 +26,11 @@ Example code in your function:
 Use the function tag `#ds-addons:edit_help` for this. Currently, only overrides of the message are supported.
 
 
+### Disabling Triggers
+To disable `/trigger ds.config`, set the score `.user_config ds.config` to 0.
+To disable `/trigger ds.send`, set the score `.send_discord ds.config` to 0.
+
+
 ## Data structure
 Everything is contained in the storage `discordsync:data`. Additionally, there are a few scoreboards for per-user data and other miscellaneous settings.
 The storage has 5 (important) objects: 

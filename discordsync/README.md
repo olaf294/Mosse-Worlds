@@ -69,7 +69,7 @@ When using Secure Tokens, your currently saved token in the config dialog **WILL
 
 ## Addons
 If you want to expand on DiscordSync, you can use the namespace `ds-addons` and the built-in function tags `function #ds-addons:edit_help` (to edit the `!help` message) and `function #ds-addons:commands` (to add your own custom commands).
-For now, there won't be much documentation on this topic, but it will come in the future.
+Use [the documentation](documentation.md#disabling-triggers) for further information on this topic.
 
 ## Uninstall
 To delete most scoreboards, storage content and blocks, run the function `discordsync:zzz/uninstall`. This will NOT ask for confirmation and there is NO way to restore the data. The datapack should be removed before the next reload.

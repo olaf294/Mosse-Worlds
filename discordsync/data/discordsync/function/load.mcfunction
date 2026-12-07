@@ -9,10 +9,11 @@ scoreboard objectives add ds.id dummy
 
 scoreboard objectives add requests dummy
 
-# load the armor stand with supporting block
+# load the armor stand with supporting block(s)
 forceload add 990 10
 execute unless entity e-0-0-0-e run summon armor_stand 1000 50 4 {UUID:[I;14,0,0,14]}
 execute unless block 1000 49 4 command_block run setblock 1000 49 4 command_block
+execute unless block 1000 49 3 chain_command_block run setblock 1000 49 3 chain_command_block[facing=north]{Command:"playerlist @a header clear",auto:1b}
 
 # Additional: Remove redundant token
 execute if score .secure_token ds.config matches 1 run data remove storage discordsync:data data.token
@@ -20,9 +21,17 @@ execute if score .secure_token ds.config matches 1 run data remove storage disco
 
 
 ## Set Version - Mmp format
-# current version: v1.4.0
-scoreboard players set .version ds.config 140
+# current version: v1.5.0
+scoreboard players set .version ds.config 150
+scoreboard players set #v_major ds.config 1
+scoreboard players set #v_minor ds.config 5
+scoreboard players set #v_patch ds.config 0
 
+
+
+## Default Values
+execute unless score .user_config ds.config matches -2147483648..2147483647 run scoreboard players set .user_config ds.config 1
+execute unless score .send_discord ds.config matches -2147483648..2147483647 run scoreboard players set .send_discord ds.config 1
 
 
 ## /http On Load

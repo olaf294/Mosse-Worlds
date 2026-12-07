@@ -1,9 +1,9 @@
 {
-    "version": "v1.4.0",
+    "version": "v1.5.0",
     
     "major": 1,
-    "minor": 4,
+    "minor": 5,
     "patch": 0,
 
-    "integer": 140
+    "integer": 150
 }

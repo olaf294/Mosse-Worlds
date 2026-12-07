@@ -5,4 +5,4 @@ data remove storage discordsync:data messages.response[-1]
 
 # Fix: Delay when parsing MiniMessage
 execute if data storage discordsync:data {data:{parse_mm:0}} run return run function discordsync:receive_loop
-schedule function discordsync:receive_loop 5t
+schedule function discordsync:receive_loop 4t

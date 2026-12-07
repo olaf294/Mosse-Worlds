@@ -4,6 +4,13 @@ $execute if data storage discordsync:data muted[{id:"$(id)"}] run return run tel
  {text:"🔔",strikethrough:1b,color:gold},{text:" ‹",color:"#3030aa"},{text:"@",color:"#6666aa"},{storage:"discordsync:data",nbt:cm.name,interpret:1b,color:"#6666aa"},{text:"› ",color:"#3030aa"},\
  {storage:"discordsync:data",nbt:cm.att,interpret:1b},{storage:"discordsync:data",nbt:cm.modifier,interpret:1b},{storage:"discordsync:data",nbt:cm.content,interpret:1b,color:"#909090"}]
 
+## Return if message hidden
+execute if score .hidden ds.config matches 1 run tellraw @a[tag=is_admin] [{text:"  ",hover_event:{action:show_text,value:[{storage:"discordsync:data",nbt:cm.time,interpret:1b,color:gray},{text:" UTC\n",color:gray},\
+ {text:" Hidden ᴍᴇꜱꜱᴀɢᴇ. Oɴʟʏ ᴀᴅᴍɪɴꜱ ᴄᴀɴ ꜱᴇᴇ ᴛʜɪꜱ. ",color:white}]}},\
+ {text:"👁",strikethrough:1b,color:gray},{text:" ‹",color:"#3030aa"},{text:"@",color:"#6666aa"},{storage:"discordsync:data",nbt:cm.name,interpret:1b,color:"#6666aa"},{text:"› ",color:"#3030aa"},\
+ {storage:"discordsync:data",nbt:cm.att,interpret:1b},{storage:"discordsync:data",nbt:cm.modifier,interpret:1b},{storage:"discordsync:data",nbt:cm.content,interpret:1b,color:"#909090"}]
+execute if score .hidden ds.config matches 1 run return run scoreboard players set .hidden ds.config 0
+
 
 ## Style 1 - Modern
 tellraw @a[scores={ds.style=1,ds.should_get=1,ds.should_get=1}] \
