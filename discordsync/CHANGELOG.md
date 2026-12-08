@@ -2,6 +2,12 @@
 This changelog documents all releases since v1.0.0.
 
 # v1.x
+## v1.5.1 — December 08, 2026
+### Fixes
+- Fixed triggers being disabled when they should have been enabled
+
+
+
 ## v1.5.0 — December 07, 2026
 ### Additions 
 - In `/trigger ds.send`, clicking "Done" now sends your message
