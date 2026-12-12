@@ -2,6 +2,12 @@
 This changelog documents all releases since v1.0.0.
 
 # v1.x
+## v1.5.2 — December 12, 2026
+### Fixes
+- Fixed version being at 1.4.0 / 1.5.0 
+
+
+
 ## v1.5.1 — December 08, 2026
 ### Fixes
 - Fixed triggers being disabled when they should have been enabled

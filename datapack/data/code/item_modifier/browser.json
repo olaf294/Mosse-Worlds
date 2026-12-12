@@ -1,7 +1,7 @@
 {
 	"type": "sequence",
 	"functions": [
-		{
+	{
 		"type": "set_components",
 		"components": {
 			"!food": {},
@@ -135,11 +135,7 @@
 		"entity": "this",
 		"lore": [
 			[
-				{
-					"text": "by ",
-					"color": "gray",
-					"italic": false
-				},
+				{"text":"by ","color":"gray","italic":false},
 				{
 					"nbt": "temp.owner_name",
 					"storage": "a",
@@ -147,7 +143,125 @@
 				}
 			]
 		],
-		"mode": "append"
+		"mode": "append",
+		"condition": {
+			"type": "int_value_check",
+			"value": {
+				"type": "storage",
+				"storage": "a",
+				"path": "multi.rank"
+			},
+			"test": 0
+		}
+	},
+	{
+		"type": "set_lore",
+		"entity": "this",
+		"lore": [
+			[
+				{"text":"by ","color":"gray","italic":false},
+				{"text":"ᴀᴍ","color":"#98fdb5"},
+				{"text":" | ","color":"dark_gray"},
+				{
+					"nbt": "temp.owner_name",
+					"storage": "a",
+					"interpret": true,
+					"color": "#9aeeb2"
+				}
+			]
+		],
+		"mode": "append",
+		"condition": {
+			"type": "int_value_check",
+			"value": {
+				"type": "storage",
+				"storage": "a",
+				"path": "multi.rank"
+			},
+			"test": 1
+		}
+	},
+	{
+		"type": "set_lore",
+		"entity": "this",
+		"lore": [
+			[
+				{"text":"by ","color":"gray","italic":false},
+				{"text":"ꜰᴍ","color":"#8888ff"},
+				{"text":" | ","color":"dark_gray"},
+				{
+					"nbt": "temp.owner_name",
+					"storage": "a",
+					"interpret": true,
+					"color": "#6ec4ff"
+				}
+			]
+		],
+		"mode": "append",
+		"condition": {
+			"type": "int_value_check",
+			"value": {
+				"type": "storage",
+				"storage": "a",
+				"path": "multi.rank"
+			},
+			"test": 2
+		}
+	},
+	{
+		"type": "set_lore",
+		"entity": "this",
+		"lore": [
+			[
+				{"text":"by ","color":"gray","italic":false},
+				{"text":"ꜰᴍ","color":"#8888ff"},
+				{"text":"²","color":"#ba094a"},
+				{"text":" | ","color":"dark_gray"},
+				{
+					"nbt": "temp.owner_name",
+					"storage": "a",
+					"interpret": true,
+					"color": "#6ec4ff"
+				}
+			]
+		],
+		"mode": "append",
+		"condition": {
+			"type": "int_value_check",
+			"value": {
+				"type": "storage",
+				"storage": "a",
+				"path": "multi.rank"
+			},
+			"test": 3
+		}
+	},
+	{
+		"type": "set_lore",
+		"entity": "this",
+		"lore": [
+			[
+				{"text":"by ","color":"gray","italic":false},
+				{"text":"xᴍ","color":"#ff33ff"},
+				{"text":" | ","color":"dark_gray"},
+				{
+					"nbt": "temp.owner_name",
+					"storage": "a",
+					"interpret": true,
+					"color": "#d662ff"
+				}
+			]
+		],
+		"mode": "append",
+		"condition": {
+			"type": "int_value_check",
+			"value": {
+				"type": "storage",
+				"storage": "a",
+				"path": "multi.rank"
+			},
+			"test": 4
+		}
 	},
 	{
 		"type": "set_lore",
@@ -161,14 +275,19 @@
 		],
 		"mode": "append",
 		"condition": {
-			"type": "int_value_check",
-			"value": {
-				"type": "storage",
-				"storage": "a",
-				"path": "temp.enforce_whitelist"
-			},
-			"test": 1
+				"type": "all_of",
+				"terms": [
+					{
+						"type": "int_value_check",
+						"value": {
+							"type": "storage",
+							"storage": "a",
+							"path": "temp.enforce_whitelist"
+						},
+						"test": 1
+					}
+				]
+			}
 		}
-	}
 	]
 }

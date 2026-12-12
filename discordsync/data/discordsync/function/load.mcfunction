@@ -21,11 +21,11 @@ execute if score .secure_token ds.config matches 1 run data remove storage disco
 
 
 ## Set Version - Mmp format
-# current version: v1.5.0
-scoreboard players set .version ds.config 150
+scoreboard players reset .version ds.config
+# current version: v1.5.2
 scoreboard players set #v_major ds.config 1
 scoreboard players set #v_minor ds.config 5
-scoreboard players set #v_patch ds.config 0
+scoreboard players set #v_patch ds.config 2
 
 
 
